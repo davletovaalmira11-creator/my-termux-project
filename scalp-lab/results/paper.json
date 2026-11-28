@@ -11,8 +11,20 @@
    "opened": "2026-11-28 21:10:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.68,
-   "last_ts": "2026-11-28 22:20:00",
-   "last_px": 43.59
+   "last_ts": "2026-11-28 23:20:00",
+   "last_px": 43.69
+  },
+  "wick_vol-OPUSDT-15m": {
+   "strategy": "wick_vol",
+   "symbol": "OPUSDT",
+   "tf": "15m",
+   "signal": -1.0,
+   "entry": 0.0692,
+   "opened": "2026-11-28 23:00:00",
+   "fee_mode": "maker",
+   "oos_sharpe": 1.83,
+   "last_ts": "2026-11-28 23:00:00",
+   "last_px": 0.0692
   }
  },
  "closed": [
@@ -4217,8 +4229,8 @@
    "reason": "rotated out"
   }
  ],
- "updated": "2026-11-28T22:29:54Z",
- "runs": 514,
+ "updated": "2026-11-28T23:27:44Z",
+ "runs": 515,
  "tops": [
   {
    "key": "wick_vol-APTUSDT-15m",
@@ -4247,27 +4259,11 @@
     "vz": 6.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 3.08,
-   "score": 3.08,
+   "oos_sharpe": 2.76,
+   "score": 2.76,
    "signal": 0.0,
    "sig_last": "2026-11-24 20:15:00",
    "sig_pct": 29.02
-  },
-  {
-   "key": "funding_revert-SUIUSDT-1m",
-   "strategy": "funding_revert",
-   "symbol": "SUIUSDT",
-   "tf": "1m",
-   "params": {
-    "h": 60,
-    "z": 1.5
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 2.45,
-   "score": 2.45,
-   "signal": 0.0,
-   "sig_last": "",
-   "sig_pct": 0.0
   },
   {
    "key": "funding_revert-ARBUSDT-1m",
@@ -4286,6 +4282,23 @@
    "sig_pct": 0.0
   },
   {
+   "key": "spike_revert-SUIUSDT-15m",
+   "strategy": "spike_revert",
+   "symbol": "SUIUSDT",
+   "tf": "15m",
+   "params": {
+    "h": 30,
+    "pct": 0.01,
+    "vz": 3.0
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 3.14,
+   "score": 2.04,
+   "signal": 0.0,
+   "sig_last": "2026-11-27 22:15:00",
+   "sig_pct": 11.29
+  },
+  {
    "key": "vol_burst_revert-ARBUSDT-5m",
    "strategy": "vol_burst_revert",
    "symbol": "ARBUSDT",
@@ -4295,8 +4308,8 @@
     "vz": 6.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 2.49,
-   "score": 1.97,
+   "oos_sharpe": 2.4,
+   "score": 1.9,
    "signal": 0.0,
    "sig_last": "2026-11-28 01:00:00",
    "sig_pct": 42.03
@@ -4315,8 +4328,8 @@
    "oos_sharpe": 1.68,
    "score": 1.64,
    "signal": 1.0,
-   "sig_last": "2026-11-28 22:20:00",
-   "sig_pct": 98.41
+   "sig_last": "2026-11-28 23:20:00",
+   "sig_pct": 99.01
   },
   {
    "key": "spike_bb-FILUSDT-15m",
@@ -4337,21 +4350,21 @@
    "sig_pct": 11.38
   },
   {
-   "key": "spike_revert-SUIUSDT-15m",
-   "strategy": "spike_revert",
-   "symbol": "SUIUSDT",
+   "key": "wick_vol-OPUSDT-15m",
+   "strategy": "wick_vol",
+   "symbol": "OPUSDT",
    "tf": "15m",
    "params": {
     "h": 30,
-    "pct": 0.01,
-    "vz": 3.0
+    "vz": 3.0,
+    "w": 0.4
    },
    "fee_mode": "maker",
-   "oos_sharpe": 2.02,
-   "score": 1.31,
-   "signal": 0.0,
-   "sig_last": "2026-11-27 22:15:00",
-   "sig_pct": 11.29
+   "oos_sharpe": 1.83,
+   "score": 0.95,
+   "signal": -1.0,
+   "sig_last": "2026-11-28 23:00:00",
+   "sig_pct": 19.55
   }
  ],
  "stats": {
@@ -4360,24 +4373,24 @@
   "winrate": 55.3,
   "equity": 661.87,
   "pnl_pct": -33.81,
-  "open": 1
+  "open": 2
  },
  "seen": {
-  "vol_burst_revert-ARBUSDT-15m": "2026-11-28 22:00:00",
-  "wick_vol-APTUSDT-15m": "2026-11-28 22:00:00",
-  "funding_revert-ARBUSDT-1m": "2026-11-28 22:28:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-11-28 22:20:00",
-  "streak_bb-LTCUSDT-5m": "2026-11-28 22:20:00",
-  "spike_revert-SUIUSDT-15m": "2026-11-28 22:00:00",
-  "spike_bb-FILUSDT-15m": "2026-11-28 22:00:00",
-  "funding_revert-SUIUSDT-1m": "2026-11-28 22:28:00"
+  "vol_burst_revert-ARBUSDT-15m": "2026-11-28 23:00:00",
+  "wick_vol-APTUSDT-15m": "2026-11-28 23:00:00",
+  "funding_revert-ARBUSDT-1m": "2026-11-28 23:26:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-11-28 23:20:00",
+  "streak_bb-LTCUSDT-5m": "2026-11-28 23:20:00",
+  "spike_revert-SUIUSDT-15m": "2026-11-28 23:00:00",
+  "spike_bb-FILUSDT-15m": "2026-11-28 23:00:00",
+  "wick_vol-OPUSDT-15m": "2026-11-28 23:00:00"
  },
  "filter_stats": {
   "total": 1960,
   "low_trades": 344,
   "low_folds": 0,
-  "low_pf": 1520,
-  "low_t": 86,
+  "low_pf": 1521,
+  "low_t": 87,
   "no_params": 0,
   "admitted": 8
  },
