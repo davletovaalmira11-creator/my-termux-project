@@ -4204,8 +4204,8 @@
    "reason": "flat signal"
   }
  ],
- "updated": "2026-11-28T14:33:13Z",
- "runs": 505,
+ "updated": "2026-11-28T15:32:39Z",
+ "runs": 506,
  "tops": [
   {
    "key": "vol_burst_revert-ARBUSDT-15m",
@@ -4303,7 +4303,7 @@
    "score": 2.36,
    "signal": 0.0,
    "sig_last": "2026-11-28 14:21:00",
-   "sig_pct": 45.5
+   "sig_pct": 43.73
   },
   {
    "key": "spike_revert-SUIUSDT-15m",
@@ -4348,14 +4348,14 @@
   "open": 0
  },
  "seen": {
-  "vol_burst_revert-ARBUSDT-15m": "2026-11-28 14:15:00",
-  "wick_vol-APTUSDT-15m": "2026-11-28 14:15:00",
-  "funding_revert-SUIUSDT-1m": "2026-11-28 14:31:00",
-  "funding_revert-ARBUSDT-1m": "2026-11-28 14:31:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-11-28 14:25:00",
-  "bb_maker-NEARUSDT-1m": "2026-11-28 14:31:00",
-  "bb_regime-NEARUSDT-1m": "2026-11-28 14:32:00",
-  "spike_revert-SUIUSDT-15m": "2026-11-28 14:15:00"
+  "vol_burst_revert-ARBUSDT-15m": "2026-11-28 15:15:00",
+  "wick_vol-APTUSDT-15m": "2026-11-28 15:15:00",
+  "funding_revert-SUIUSDT-1m": "2026-11-28 15:31:00",
+  "funding_revert-ARBUSDT-1m": "2026-11-28 15:30:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-11-28 15:25:00",
+  "bb_maker-NEARUSDT-1m": "2026-11-28 15:31:00",
+  "bb_regime-NEARUSDT-1m": "2026-11-28 15:31:00",
+  "spike_revert-SUIUSDT-15m": "2026-11-28 15:15:00"
  },
  "filter_stats": {
   "total": 1960,
