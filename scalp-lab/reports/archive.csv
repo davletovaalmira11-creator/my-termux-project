@@ -2,7 +2,7 @@ strategy,symbol,tf,oos_sharpe,oos_pf,oos_t,trades,folds,param_stability,days,wav
 spike_bb,ATOMUSDT,1m,4.742,1.325,3.09,63,31,0.52,180,,filtered
 wick_vol,APTUSDT,15m,3.26,1.105,2.99,543,22,0.41,365,,passed
 spike_revert,SUIUSDT,15m,3.139,1.117,2.88,247,22,0.23,365,,passed
-vol_burst_revert,ARBUSDT,15m,2.792,1.068,2.56,318,22,0.36,365,,passed
+vol_burst_revert,ARBUSDT,15m,2.762,1.066,2.54,306,22,0.36,365,,passed
 crash_revert,PEPEUSDT,15m,2.578,1.142,2.37,129,22,0.23,365,,filtered
 crash_revert,SUIUSDT,1m,2.534,1.542,1.65,16,31,0.45,180,,filtered
 spike_bb,BNBUSDT,5m,2.433,1.308,2.31,45,47,0.32,365,,filtered
