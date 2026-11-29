@@ -11,8 +11,8 @@
    "opened": "2026-11-28 21:10:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.68,
-   "last_ts": "2026-11-29 03:05:00",
-   "last_px": 43.75
+   "last_ts": "2026-11-29 04:15:00",
+   "last_px": 43.62
   },
   "wick_vol-OPUSDT-15m": {
    "strategy": "wick_vol",
@@ -23,8 +23,8 @@
    "opened": "2026-11-28 23:00:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.83,
-   "last_ts": "2026-11-29 02:45:00",
-   "last_px": 0.0669
+   "last_ts": "2026-11-29 04:00:00",
+   "last_px": 0.0685
   }
  },
  "closed": [
@@ -4229,8 +4229,8 @@
    "reason": "rotated out"
   }
  ],
- "updated": "2026-11-29T03:13:31Z",
- "runs": 518,
+ "updated": "2026-11-29T04:24:43Z",
+ "runs": 519,
  "tops": [
   {
    "key": "wick_vol-APTUSDT-15m",
@@ -4259,8 +4259,8 @@
     "vz": 6.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 3.08,
-   "score": 3.08,
+   "oos_sharpe": 2.79,
+   "score": 2.79,
    "signal": 0.0,
    "sig_last": "2026-11-24 20:15:00",
    "sig_pct": 29.02
@@ -4325,11 +4325,11 @@
     "n_streak": 3
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.89,
-   "score": 1.84,
+   "oos_sharpe": 1.68,
+   "score": 1.64,
    "signal": 1.0,
-   "sig_last": "2026-11-29 03:05:00",
-   "sig_pct": 98.81
+   "sig_last": "2026-11-29 04:15:00",
+   "sig_pct": 98.46
   },
   {
    "key": "spike_bb-FILUSDT-15m",
@@ -4363,8 +4363,8 @@
    "oos_sharpe": 1.83,
    "score": 0.95,
    "signal": -1.0,
-   "sig_last": "2026-11-29 02:45:00",
-   "sig_pct": 20.85
+   "sig_last": "2026-11-29 04:00:00",
+   "sig_pct": 21.29
   }
  ],
  "stats": {
@@ -4376,14 +4376,14 @@
   "open": 2
  },
  "seen": {
-  "vol_burst_revert-ARBUSDT-15m": "2026-11-29 02:45:00",
-  "wick_vol-APTUSDT-15m": "2026-11-29 02:45:00",
-  "funding_revert-ARBUSDT-1m": "2026-11-29 03:11:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-11-29 03:05:00",
-  "streak_bb-LTCUSDT-5m": "2026-11-29 03:05:00",
-  "spike_revert-SUIUSDT-15m": "2026-11-29 02:45:00",
-  "spike_bb-FILUSDT-15m": "2026-11-29 02:45:00",
-  "wick_vol-OPUSDT-15m": "2026-11-29 02:45:00"
+  "vol_burst_revert-ARBUSDT-15m": "2026-11-29 04:00:00",
+  "wick_vol-APTUSDT-15m": "2026-11-29 04:00:00",
+  "funding_revert-ARBUSDT-1m": "2026-11-29 04:23:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-11-29 04:15:00",
+  "streak_bb-LTCUSDT-5m": "2026-11-29 04:15:00",
+  "spike_revert-SUIUSDT-15m": "2026-11-29 04:00:00",
+  "spike_bb-FILUSDT-15m": "2026-11-29 04:00:00",
+  "wick_vol-OPUSDT-15m": "2026-11-29 04:00:00"
  },
  "filter_stats": {
   "total": 1960,
