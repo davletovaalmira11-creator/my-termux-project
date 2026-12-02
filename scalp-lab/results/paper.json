@@ -1,6 +1,6 @@
 {
  "capital_start": 1000.0,
- "equity": 753.8184373691508,
+ "equity": 753.9730100099509,
  "positions": {
   "vol_burst_revert-ARBUSDT-15m": {
    "strategy": "vol_burst_revert",
@@ -11,37 +11,23 @@
    "opened": "2026-12-01 17:15:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.76,
-   "last_ts": "2026-12-02 12:30:00",
-   "last_px": 0.1177
+   "last_ts": "2026-12-02 14:45:00",
+   "last_px": 0.1186
   },
   "streak_bb-LTCUSDT-5m": {
    "strategy": "streak_bb",
    "symbol": "LTCUSDT",
    "tf": "5m",
-   "signal": -1.0,
-   "entry": 42.55,
-   "opened": "2026-12-02 12:20:00",
+   "signal": 1.0,
+   "entry": 42.52,
+   "opened": "2026-12-02 14:10:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.68,
-   "last_ts": "2026-12-02 12:45:00",
-   "last_px": 42.61
+   "last_ts": "2026-12-02 15:00:00",
+   "last_px": 42.58
   }
  },
  "closed": [
-  {
-   "key": "bb_regime-NEARUSDT-1m",
-   "strategy": "bb_regime",
-   "symbol": "NEARUSDT",
-   "tf": "1m",
-   "side": "short",
-   "entry": 3.354,
-   "exit": 3.38,
-   "pnl_pct": -0.8252,
-   "opened": "2026-11-19 03:23:00",
-   "closed_ts": "2026-11-19 05:37:00",
-   "fee_mode": "maker",
-   "reason": "signal flip"
-  },
   {
    "key": "streak_bb-LTCUSDT-5m",
    "strategy": "streak_bb",
@@ -4227,10 +4213,24 @@
    "closed_ts": "2026-12-02 12:20:00",
    "fee_mode": "maker",
    "reason": "signal flip"
+  },
+  {
+   "key": "streak_bb-LTCUSDT-5m",
+   "strategy": "streak_bb",
+   "symbol": "LTCUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 42.55,
+   "exit": 42.52,
+   "pnl_pct": 0.0205,
+   "opened": "2026-12-02 12:20:00",
+   "closed_ts": "2026-12-02 14:10:00",
+   "fee_mode": "maker",
+   "reason": "signal flip"
   }
  ],
- "updated": "2026-12-02T12:51:47Z",
- "runs": 571,
+ "updated": "2026-12-02T15:06:11Z",
+ "runs": 572,
  "tops": [
   {
    "key": "wick_vol-APTUSDT-15m",
@@ -4262,8 +4262,8 @@
    "oos_sharpe": 2.79,
    "score": 2.79,
    "signal": 1.0,
-   "sig_last": "2026-12-02 12:30:00",
-   "sig_pct": 32.84
+   "sig_last": "2026-12-02 14:45:00",
+   "sig_pct": 33.62
   },
   {
    "key": "funding_revert-ARBUSDT-1m",
@@ -4278,8 +4278,8 @@
    "oos_sharpe": 2.37,
    "score": 2.37,
    "signal": 0.0,
-   "sig_last": "2026-11-30 16:56:00",
-   "sig_pct": 1.98
+   "sig_last": "",
+   "sig_pct": 0.0
   },
   {
    "key": "spike_revert-SUIUSDT-15m",
@@ -4311,9 +4311,9 @@
    "fee_mode": "maker",
    "oos_sharpe": 1.68,
    "score": 1.64,
-   "signal": -1.0,
-   "sig_last": "2026-12-02 12:45:00",
-   "sig_pct": 98.81
+   "signal": 1.0,
+   "sig_last": "2026-12-02 15:00:00",
+   "sig_pct": 98.96
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -4369,21 +4369,21 @@
  ],
  "stats": {
   "n_trades": 300,
-  "wins": 174,
-  "winrate": 58.0,
-  "equity": 753.82,
-  "pnl_pct": -24.62,
+  "wins": 175,
+  "winrate": 58.3,
+  "equity": 753.97,
+  "pnl_pct": -24.6,
   "open": 2
  },
  "seen": {
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-02 12:30:00",
-  "wick_vol-APTUSDT-15m": "2026-12-02 12:30:00",
-  "funding_revert-ARBUSDT-1m": "2026-12-02 12:50:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-02 12:45:00",
-  "streak_bb-LTCUSDT-5m": "2026-12-02 12:45:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-02 12:30:00",
-  "spike_bb-FILUSDT-15m": "2026-12-02 12:30:00",
-  "wick_vol-OPUSDT-15m": "2026-12-02 12:30:00"
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-02 14:45:00",
+  "wick_vol-APTUSDT-15m": "2026-12-02 14:45:00",
+  "funding_revert-ARBUSDT-1m": "2026-12-02 15:04:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-02 15:00:00",
+  "streak_bb-LTCUSDT-5m": "2026-12-02 15:00:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-02 14:45:00",
+  "spike_bb-FILUSDT-15m": "2026-12-02 14:45:00",
+  "wick_vol-OPUSDT-15m": "2026-12-02 14:45:00"
  },
  "filter_stats": {
   "total": 1960,
