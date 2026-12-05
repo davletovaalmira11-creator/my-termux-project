@@ -11,8 +11,8 @@
    "opened": "2026-12-04 22:45:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.79,
-   "last_ts": "2026-12-05 19:15:00",
-   "last_px": 0.0975
+   "last_ts": "2026-12-05 20:15:00",
+   "last_px": 0.0995
   },
   "vol_burst_revert-ARBUSDT-5m": {
    "strategy": "vol_burst_revert",
@@ -23,8 +23,8 @@
    "opened": "2026-12-05 10:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.49,
-   "last_ts": "2026-12-05 19:35:00",
-   "last_px": 0.0978
+   "last_ts": "2026-12-05 20:30:00",
+   "last_px": 0.0997
   }
  },
  "closed": [
@@ -4229,8 +4229,8 @@
    "reason": "rotated out"
   }
  ],
- "updated": "2026-12-05T19:42:23Z",
- "runs": 625,
+ "updated": "2026-12-05T20:36:17Z",
+ "runs": 626,
  "tops": [
   {
    "key": "wick_vol-APTUSDT-15m",
@@ -4243,27 +4243,11 @@
     "w": 0.5
    },
    "fee_mode": "maker",
-   "oos_sharpe": 2.91,
-   "score": 2.65,
+   "oos_sharpe": 3.26,
+   "score": 3.26,
    "signal": 0.0,
    "sig_last": "2026-12-05 16:45:00",
    "sig_pct": 17.9
-  },
-  {
-   "key": "funding_revert-ARBUSDT-1m",
-   "strategy": "funding_revert",
-   "symbol": "ARBUSDT",
-   "tf": "1m",
-   "params": {
-    "h": 30,
-    "z": 1.5
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 2.37,
-   "score": 2.37,
-   "signal": 0.0,
-   "sig_last": "",
-   "sig_pct": 0.0
   },
   {
    "key": "vol_burst_revert-ARBUSDT-15m",
@@ -4278,25 +4262,8 @@
    "oos_sharpe": 2.36,
    "score": 2.15,
    "signal": 1.0,
-   "sig_last": "2026-12-05 19:15:00",
-   "sig_pct": 43.79
-  },
-  {
-   "key": "spike_revert-SUIUSDT-15m",
-   "strategy": "spike_revert",
-   "symbol": "SUIUSDT",
-   "tf": "15m",
-   "params": {
-    "h": 30,
-    "pct": 0.01,
-    "vz": 3.0
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 3.14,
-   "score": 2.04,
-   "signal": 0.0,
-   "sig_last": "2026-12-05 06:45:00",
-   "sig_pct": 16.59
+   "sig_last": "2026-12-05 20:15:00",
+   "sig_pct": 44.14
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -4311,8 +4278,25 @@
    "oos_sharpe": 2.48,
    "score": 1.96,
    "signal": 1.0,
-   "sig_last": "2026-12-05 19:35:00",
-   "sig_pct": 33.95
+   "sig_last": "2026-12-05 20:30:00",
+   "sig_pct": 34.49
+  },
+  {
+   "key": "spike_revert-SUIUSDT-15m",
+   "strategy": "spike_revert",
+   "symbol": "SUIUSDT",
+   "tf": "15m",
+   "params": {
+    "h": 30,
+    "pct": 0.01,
+    "vz": 3.0
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 2.5,
+   "score": 1.62,
+   "signal": 0.0,
+   "sig_last": "2026-12-05 06:45:00",
+   "sig_pct": 16.59
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -4359,22 +4343,21 @@
   "open": 2
  },
  "seen": {
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-05 19:15:00",
-  "wick_vol-APTUSDT-15m": "2026-12-05 19:15:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-05 19:35:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-05 19:15:00",
-  "spike_bb-FILUSDT-15m": "2026-12-05 19:15:00",
-  "wick_vol-OPUSDT-15m": "2026-12-05 19:15:00",
-  "funding_revert-ARBUSDT-1m": "2026-12-05 19:41:00"
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-05 20:15:00",
+  "wick_vol-APTUSDT-15m": "2026-12-05 20:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-05 20:30:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-05 20:15:00",
+  "spike_bb-FILUSDT-15m": "2026-12-05 20:15:00",
+  "wick_vol-OPUSDT-15m": "2026-12-05 20:15:00"
  },
  "filter_stats": {
   "total": 1960,
   "low_trades": 344,
   "low_folds": 0,
   "low_pf": 1522,
-  "low_t": 87,
+  "low_t": 88,
   "no_params": 0,
-  "admitted": 7
+  "admitted": 6
  },
  "candidates": [
   {
@@ -4438,6 +4421,16 @@
    "reason": "low_trades"
   },
   {
+   "strategy": "funding_revert",
+   "symbol": "ARBUSDT",
+   "tf": "1m",
+   "sharpe": 2.1,
+   "t": 1.37,
+   "pf": 1.025,
+   "stability": 0.45,
+   "reason": "low_t"
+  },
+  {
    "strategy": "crash_revert",
    "symbol": "ARBUSDT",
    "tf": "1m",
@@ -4485,16 +4478,6 @@
    "t": 1.72,
    "pf": 1.454,
    "stability": 0.6,
-   "reason": "low_trades"
-  },
-  {
-   "strategy": "crash_revert",
-   "symbol": "SUIUSDT",
-   "tf": "5m",
-   "sharpe": 1.78,
-   "t": 1.69,
-   "pf": 1.151,
-   "stability": 0.19,
    "reason": "low_trades"
   }
  ]
