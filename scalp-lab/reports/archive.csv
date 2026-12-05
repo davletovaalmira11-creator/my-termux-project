@@ -331,13 +331,13 @@ flow_fade,LINKUSDT,5m,0.072,1.001,0.07,2339,47,0.43,365,,filtered
 funding_revert,NEARUSDT,5m,0.071,1.001,0.07,1568,47,0.38,365,,filtered
 bb_maker,ATOMUSDT,5m,0.068,1.001,0.06,1916,47,0.28,365,,filtered
 streak_vol,BTCUSDT,15m,0.067,1.002,0.06,352,22,0.23,365,,filtered
+streak_bb,NEARUSDT,5m,0.067,1.001,0.13,9466,47,0.4,1460,,filtered
 bb_vol,NEARUSDT,5m,0.066,1.001,0.06,1142,47,0.13,365,,filtered
 vol_drift,UNIUSDT,15m,0.059,1.001,0.05,273,22,0.32,365,,filtered
 streak_vol,LTCUSDT,5m,0.058,1.001,0.08,2369,47,0.13,730,,filtered
 squeeze_pop,NEARUSDT,15m,0.055,1.005,0.05,38,22,0.73,365,,filtered
 squeeze_pop,DOTUSDT,5m,0.05,1.003,0.05,77,47,0.34,365,,filtered
 funding_revert,FILUSDT,5m,0.04,1.001,0.04,1634,47,0.28,365,,filtered
-streak_bb,NEARUSDT,5m,0.038,1.0,0.05,4890,47,0.36,730,,filtered
 bb_vol,UNIUSDT,1m,0.03,1.0,0.02,2366,31,0.19,180,,filtered
 bb_vol,LINKUSDT,5m,0.029,1.0,0.03,1145,47,0.15,365,,filtered
 funding_revert,ADAUSDT,5m,0.029,1.0,0.03,1594,47,0.28,365,,filtered
@@ -708,6 +708,7 @@ bb_vol,AVAXUSDT,5m,-0.57,0.99,-0.54,1118,47,0.11,365,,filtered
 wick_vol,SOLUSDT,15m,-0.571,0.983,-0.52,410,22,0.27,365,,filtered
 spike_bb,DOTUSDT,5m,-0.573,0.976,-0.54,206,47,0.19,365,,filtered
 qr_revert,ADAUSDT,15m,-0.579,0.989,-0.53,659,22,0.32,365,,filtered
+vol_burst_revert,UNIUSDT,1m,-0.584,0.996,-0.54,3888,31,0.29,360,,filtered
 vol_burst_revert,APTUSDT,15m,-0.586,0.987,-0.54,275,22,0.32,365,,filtered
 bb_maker,DOTUSDT,15m,-0.596,0.987,-0.55,573,22,0.27,365,,filtered
 vol_drift,APTUSDT,15m,-0.597,0.987,-0.55,321,22,0.27,365,,filtered
@@ -1011,7 +1012,6 @@ spike_bb,UNIUSDT,15m,-1.423,0.942,-1.31,181,22,0.27,365,,filtered
 spike_follow,XRPUSDT,5m,-1.426,0.948,-1.35,336,47,0.19,365,,filtered
 bollinger_reversion,UNIUSDT,5m,-1.428,0.978,-1.36,2072,47,0.57,365,,filtered
 qr_revert,SOLUSDT,15m,-1.431,0.971,-1.31,594,22,0.45,365,,filtered
-vol_burst_revert,UNIUSDT,1m,-1.437,0.99,-1.87,8675,31,0.39,720,,filtered
 funding_revert,ETHUSDT,1m,-1.437,0.984,-0.94,878,31,0.52,180,,filtered
 vwap_reversion,UNIUSDT,3m,-1.444,0.976,-1.37,1859,47,0.64,365,,filtered
 bb_regime,ETHUSDT,5m,-1.445,0.98,-1.37,1213,47,0.3,365,,filtered
