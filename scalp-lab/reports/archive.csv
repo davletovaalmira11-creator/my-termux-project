@@ -1,9 +1,9 @@
 strategy,symbol,tf,oos_sharpe,oos_pf,oos_t,trades,folds,param_stability,days,wave,verdict
 spike_bb,ATOMUSDT,1m,4.742,1.325,3.09,63,31,0.52,180,,filtered
+spike_revert,SUIUSDT,15m,3.139,1.117,2.88,247,22,0.23,365,,passed
 wick_vol,APTUSDT,15m,2.91,1.106,2.67,526,22,0.32,365,,passed
 crash_revert,PEPEUSDT,15m,2.578,1.142,2.37,129,22,0.23,365,,filtered
 crash_revert,SUIUSDT,1m,2.534,1.542,1.65,16,31,0.45,180,,filtered
-spike_revert,SUIUSDT,15m,2.501,1.09,2.3,257,22,0.23,365,,passed
 vol_burst_revert,ARBUSDT,5m,2.485,1.037,2.36,903,47,0.28,365,,passed
 spike_bb,BNBUSDT,5m,2.433,1.308,2.31,45,47,0.32,365,,filtered
 funding_revert,ARBUSDT,1m,2.366,1.031,1.54,724,31,0.52,180,,passed
