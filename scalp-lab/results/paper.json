@@ -4204,8 +4204,8 @@
    "reason": "flat signal"
   }
  ],
- "updated": "2026-12-07T01:30:50Z",
- "runs": 631,
+ "updated": "2026-12-07T10:35:19Z",
+ "runs": 632,
  "tops": [
   {
    "key": "wick_vol-APTUSDT-15m",
@@ -4218,8 +4218,8 @@
     "w": 0.5
    },
    "fee_mode": "maker",
-   "oos_sharpe": 2.91,
-   "score": 2.65,
+   "oos_sharpe": 3.26,
+   "score": 3.26,
    "signal": 0.0,
    "sig_last": "2026-12-06 14:00:00",
    "sig_pct": 20.68
@@ -4254,7 +4254,7 @@
    "score": 1.96,
    "signal": 0.0,
    "sig_last": "2026-12-06 23:50:00",
-   "sig_pct": 43.82
+   "sig_pct": 41.39
   },
   {
    "key": "spike_revert-SUIUSDT-15m",
@@ -4288,7 +4288,7 @@
    "score": 1.43,
    "signal": 0.0,
    "sig_last": "2026-12-05 14:15:00",
-   "sig_pct": 12.25
+   "sig_pct": 10.86
   },
   {
    "key": "spike_bb-FILUSDT-15m",
@@ -4318,19 +4318,19 @@
   "open": 0
  },
  "seen": {
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-07 01:15:00",
-  "wick_vol-APTUSDT-15m": "2026-12-07 01:15:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-07 01:25:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-07 01:15:00",
-  "spike_bb-FILUSDT-15m": "2026-12-07 01:15:00",
-  "wick_vol-OPUSDT-15m": "2026-12-07 01:15:00"
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-07 10:15:00",
+  "wick_vol-APTUSDT-15m": "2026-12-07 10:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-07 10:30:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-07 10:15:00",
+  "spike_bb-FILUSDT-15m": "2026-12-07 10:15:00",
+  "wick_vol-OPUSDT-15m": "2026-12-07 10:15:00"
  },
  "filter_stats": {
   "total": 1960,
   "low_trades": 344,
   "low_folds": 0,
-  "low_pf": 1523,
-  "low_t": 87,
+  "low_pf": 1522,
+  "low_t": 88,
   "no_params": 0,
   "admitted": 6
  },
