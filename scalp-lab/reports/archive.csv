@@ -2,7 +2,7 @@ strategy,symbol,tf,oos_sharpe,oos_pf,oos_t,trades,folds,param_stability,days,wav
 spike_bb,ATOMUSDT,1m,4.742,1.325,3.09,63,31,0.52,180,,filtered
 wick_vol,APTUSDT,15m,3.26,1.105,2.99,543,22,0.41,365,,passed
 spike_revert,SUIUSDT,15m,3.139,1.117,2.88,247,22,0.23,365,,passed
-vol_burst_revert,ARBUSDT,15m,3.08,1.075,2.83,322,22,0.36,365,,passed
+vol_burst_revert,ARBUSDT,15m,2.762,1.066,2.54,306,22,0.36,365,,passed
 crash_revert,PEPEUSDT,15m,2.578,1.142,2.37,129,22,0.23,365,,filtered
 crash_revert,SUIUSDT,1m,2.534,1.542,1.65,16,31,0.45,180,,filtered
 vol_burst_revert,ARBUSDT,5m,2.485,1.037,2.36,903,47,0.28,365,,passed
@@ -199,7 +199,6 @@ spike_bb,DOGEUSDT,15m,0.466,1.024,0.43,180,22,0.23,365,,filtered
 squeeze_pop,BTCUSDT,15m,0.463,1.034,0.43,83,22,0.32,365,,filtered
 streak_vol,ADAUSDT,15m,0.461,1.014,0.42,324,22,0.36,365,,filtered
 funding_revert,ADAUSDT,15m,0.459,1.011,0.42,383,22,0.32,365,,filtered
-streak_vol,LTCUSDT,5m,0.458,1.01,0.87,4979,47,0.21,1460,,filtered
 ema_snap,SOLUSDT,15m,0.458,1.017,0.42,647,22,0.36,365,,filtered
 spike_revert,DOTUSDT,1m,0.458,1.039,0.3,41,31,0.39,180,,filtered
 spike_bb,DOTUSDT,15m,0.454,1.019,0.42,175,22,0.23,365,,filtered
@@ -221,7 +220,6 @@ streak_bb,APTUSDT,15m,0.39,1.006,0.36,762,22,0.32,365,,filtered
 bb_vol,SUIUSDT,5m,0.387,1.007,0.37,1094,47,0.15,365,,filtered
 qr_revert,NEARUSDT,5m,0.386,1.004,0.37,2382,47,0.38,365,,filtered
 spike_revert,PEPEUSDT,1m,0.385,1.017,0.25,118,31,0.19,180,,filtered
-wick_vol,OPUSDT,5m,0.38,1.008,0.72,5615,47,0.15,1460,,filtered
 funding_revert,LTCUSDT,15m,0.378,1.009,0.35,423,22,0.32,365,,filtered
 spike_revert,BNBUSDT,5m,0.378,1.039,0.36,53,47,0.3,365,,filtered
 bb_regime,DOTUSDT,5m,0.377,1.005,0.36,1303,47,0.21,365,,filtered
@@ -334,6 +332,7 @@ bb_maker,ATOMUSDT,5m,0.068,1.001,0.06,1916,47,0.28,365,,filtered
 streak_vol,BTCUSDT,15m,0.067,1.002,0.06,352,22,0.23,365,,filtered
 bb_vol,NEARUSDT,5m,0.066,1.001,0.06,1142,47,0.13,365,,filtered
 vol_drift,UNIUSDT,15m,0.059,1.001,0.05,273,22,0.32,365,,filtered
+streak_vol,LTCUSDT,5m,0.058,1.001,0.08,2369,47,0.13,730,,filtered
 squeeze_pop,NEARUSDT,15m,0.055,1.005,0.05,38,22,0.73,365,,filtered
 squeeze_pop,DOTUSDT,5m,0.05,1.003,0.05,77,47,0.34,365,,filtered
 funding_revert,FILUSDT,5m,0.04,1.001,0.04,1634,47,0.28,365,,filtered
@@ -535,6 +534,7 @@ spike_follow,XRPUSDT,1m,-0.151,0.989,-0.1,72,31,0.26,180,,filtered
 spike_bb,UNIUSDT,5m,-0.151,0.992,-0.14,206,47,0.3,365,,filtered
 bb_fast,OPUSDT,15m,-0.156,0.997,-0.14,1482,22,0.36,365,,filtered
 squeeze_pop,LTCUSDT,5m,-0.159,0.992,-0.15,115,47,0.36,365,,filtered
+wick_vol,OPUSDT,5m,-0.16,0.997,-0.21,2870,47,0.17,730,,filtered
 funding_revert,LTCUSDT,5m,-0.161,0.998,-0.15,1812,47,0.4,365,,filtered
 vwap_reversion,OPUSDT,15m,-0.165,0.995,-0.15,569,22,0.41,365,,filtered
 qr_revert,NEARUSDT,1m,-0.168,0.999,-0.11,4905,31,0.39,180,,filtered
