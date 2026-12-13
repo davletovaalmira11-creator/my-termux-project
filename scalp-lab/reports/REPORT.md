@@ -11,13 +11,13 @@ maker = вход лимитными ордерами (0.02%), taker = по ры�
 
 | # | стратегия | пара | TF | Sharpe | PF | t | сделок | сд/день | в день | в месяц | $/мес на $1000 | стаб. | режим |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | wick_vol | APTUSDT | 15m | 3.35 | 1.11 | 3.1 | 530 | 1.5 | +0.262% | +8.15% | $+82 | 32% | maker |
+| 1 | wick_vol | APTUSDT | 15m | 3.26 | 1.11 | 3.0 | 543 | 1.5 | +0.259% | +8.07% | $+81 | 41% | maker |
 | 2 | vol_burst_revert | ARBUSDT | 15m | 3.14 | 1.08 | 2.9 | 326 | 0.9 | +0.298% | +9.35% | $+93 | 36% | maker |
-| 3 | spike_revert | SUIUSDT | 15m | 2.58 | 1.09 | 2.4 | 272 | 0.7 | +0.202% | +6.25% | $+63 | 18% | maker |
-| 4 | funding_revert | ARBUSDT | 1m | 2.37 | 1.03 | 1.5 | 724 | 4.0 | +0.167% | +5.14% | $+51 | 52% | maker |
-| 5 | wick_vol | OPUSDT | 15m | 2.04 | 1.06 | 1.9 | 503 | 1.4 | +0.191% | +5.88% | $+59 | 32% | maker |
-| 6 | funding_revert | SUIUSDT | 1m | 1.75 | 1.02 | 1.1 | 752 | 4.2 | +0.107% | +3.25% | $+33 | 32% | maker |
-| 7 | vol_burst_revert | ARBUSDT | 5m | 1.70 | 1.03 | 1.6 | 928 | 2.5 | +0.216% | +6.68% | $+67 | 26% | maker |
+| 3 | funding_revert | ARBUSDT | 1m | 2.73 | 1.03 | 1.8 | 790 | 4.4 | +0.197% | +6.07% | $+61 | 48% | maker |
+| 4 | spike_revert | SUIUSDT | 15m | 2.50 | 1.09 | 2.3 | 257 | 0.7 | +0.196% | +6.05% | $+60 | 23% | maker |
+| 5 | vol_burst_revert | ARBUSDT | 5m | 2.48 | 1.04 | 2.4 | 903 | 2.5 | +0.269% | +8.38% | $+84 | 28% | maker |
+| 6 | wick_vol | OPUSDT | 15m | 2.04 | 1.06 | 1.9 | 503 | 1.4 | +0.191% | +5.88% | $+59 | 32% | maker |
+| 7 | funding_revert | SUIUSDT | 1m | 1.75 | 1.02 | 1.1 | 752 | 4.2 | +0.107% | +3.25% | $+33 | 32% | maker |
 | 8 | wick_vol | AVAXUSDT | 15m | 1.48 | 1.05 | 1.4 | 455 | 1.2 | +0.112% | +3.41% | $+34 | 23% | maker |
 | 9 | streak_bb | ADAUSDT | 5m | 1.40 | 1.01 | 1.3 | 2596 | 7.1 | +0.181% | +5.57% | $+56 | 47% | maker |
 | 10 | level_fade | APTUSDT | 15m | 1.30 | 1.03 | 1.2 | 962 | 2.6 | +0.168% | +5.15% | $+52 | 36% | maker |
@@ -41,16 +41,16 @@ maker = вход лимитными ордерами (0.02%), taker = по ры�
 | стратегия | TF | пар | медиана Sharpe | медиана PF | пар с Sharpe>0 | режим |
 |---|---|---|---|---|---|---|
 | ema_snap | 15m | 1 | 1.23 | 1.05 | 1 | maker |
-| funding_revert | 1m | 2 | 2.06 | 1.03 | 2 | maker |
+| funding_revert | 1m | 2 | 2.24 | 1.03 | 2 | maker |
 | funding_revert | 5m | 2 | 1.18 | 1.01 | 2 | maker |
 | level_fade | 15m | 1 | 1.30 | 1.03 | 1 | maker |
 | qr_revert | 5m | 1 | 1.12 | 1.01 | 1 | maker |
 | spike_bb | 15m | 1 | 1.23 | 1.05 | 1 | maker |
-| spike_revert | 15m | 1 | 2.58 | 1.09 | 1 | maker |
+| spike_revert | 15m | 1 | 2.50 | 1.09 | 1 | maker |
 | streak_bb | 5m | 2 | 1.28 | 1.01 | 2 | maker |
 | streak_vol | 15m | 1 | 0.90 | 1.03 | 1 | maker |
 | vol_burst_revert | 15m | 1 | 3.14 | 1.08 | 1 | maker |
-| vol_burst_revert | 5m | 1 | 1.70 | 1.03 | 1 | maker |
+| vol_burst_revert | 5m | 1 | 2.48 | 1.04 | 1 | maker |
 | vol_pop | 15m | 1 | 1.28 | 1.05 | 1 | taker |
 | wick_vol | 15m | 3 | 2.04 | 1.06 | 3 | maker |
 | wick_vol | 5m | 1 | 0.54 | 1.01 | 1 | maker |
