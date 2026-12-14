@@ -14,7 +14,7 @@ maker = вход лимитными ордерами (0.02%), taker = по ры�
 | 1 | vol_burst_revert | ARBUSDT | 15m | 3.14 | 1.08 | 2.9 | 326 | 0.9 | +0.298% | +9.35% | $+93 | 36% | maker |
 | 2 | wick_vol | APTUSDT | 15m | 2.91 | 1.11 | 2.7 | 526 | 1.4 | +0.226% | +7.01% | $+70 | 32% | maker |
 | 3 | funding_revert | ARBUSDT | 1m | 2.73 | 1.03 | 1.8 | 790 | 4.4 | +0.197% | +6.07% | $+61 | 48% | maker |
-| 4 | spike_revert | SUIUSDT | 15m | 2.50 | 1.09 | 2.3 | 257 | 0.7 | +0.196% | +6.05% | $+60 | 23% | maker |
+| 4 | spike_revert | SUIUSDT | 15m | 2.58 | 1.09 | 2.4 | 272 | 0.7 | +0.202% | +6.25% | $+63 | 18% | maker |
 | 5 | vol_burst_revert | ARBUSDT | 5m | 2.48 | 1.04 | 2.4 | 903 | 2.5 | +0.269% | +8.38% | $+84 | 28% | maker |
 | 6 | wick_vol | OPUSDT | 15m | 2.04 | 1.06 | 1.9 | 503 | 1.4 | +0.191% | +5.88% | $+59 | 32% | maker |
 | 7 | funding_revert | SUIUSDT | 1m | 1.75 | 1.02 | 1.1 | 752 | 4.2 | +0.107% | +3.25% | $+33 | 32% | maker |
@@ -46,7 +46,7 @@ maker = вход лимитными ордерами (0.02%), taker = по ры�
 | level_fade | 15m | 1 | 1.30 | 1.03 | 1 | maker |
 | qr_revert | 5m | 1 | 1.12 | 1.01 | 1 | maker |
 | spike_bb | 15m | 1 | 1.23 | 1.05 | 1 | maker |
-| spike_revert | 15m | 1 | 2.50 | 1.09 | 1 | maker |
+| spike_revert | 15m | 1 | 2.58 | 1.09 | 1 | maker |
 | streak_bb | 5m | 2 | 1.28 | 1.01 | 2 | maker |
 | streak_vol | 15m | 1 | 0.90 | 1.03 | 1 | maker |
 | vol_burst_revert | 15m | 1 | 3.14 | 1.08 | 1 | maker |
