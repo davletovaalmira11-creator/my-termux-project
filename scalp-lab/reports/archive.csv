@@ -21,7 +21,6 @@ crash_revert,DOGEUSDT,5m,1.746,1.176,1.66,55,47,0.32,365,,filtered
 vol_burst_revert,ARBUSDT,5m,1.703,1.025,1.62,928,47,0.26,365,,passed
 spike_revert,ATOMUSDT,1m,1.7,1.103,1.11,65,31,0.32,180,,filtered
 spike_bb,FILUSDT,15m,1.691,1.064,1.55,265,22,0.27,365,,passed
-streak_bb,LTCUSDT,5m,1.682,1.017,1.6,2545,47,0.34,365,,passed
 spike_bb,SUIUSDT,5m,1.602,1.086,1.52,162,47,0.23,365,,filtered
 crash_revert,ARBUSDT,5m,1.592,1.139,1.51,51,47,0.19,365,,filtered
 spike_bb,SOLUSDT,5m,1.569,1.091,1.49,132,47,0.23,365,,filtered
@@ -73,6 +72,7 @@ crash_revert,DOGEUSDT,15m,1.038,1.116,0.95,45,22,0.23,365,,filtered
 streak_vol,APTUSDT,15m,1.035,1.034,0.95,313,22,0.23,365,,filtered
 bb_regime,APTUSDT,1m,1.032,1.007,0.67,1977,31,0.58,180,,filtered
 bb_regime,LTCUSDT,1m,1.019,1.007,0.66,2265,31,0.42,180,,filtered
+streak_bb,LTCUSDT,5m,1.014,1.01,0.96,2430,47,0.38,365,,filtered
 ema_snap,LTCUSDT,15m,1.008,1.04,0.93,640,22,0.45,365,,filtered
 crash_revert,BTCUSDT,15m,1.007,1.144,0.93,25,22,0.5,365,,filtered
 vol_drift,PEPEUSDT,15m,1.004,1.025,0.92,337,22,0.32,365,,filtered
@@ -522,7 +522,6 @@ ema_snap,DOGEUSDT,15m,-0.127,0.995,-0.12,524,22,0.5,365,,filtered
 bb_maker,LINKUSDT,5m,-0.129,0.998,-0.12,1748,47,0.38,365,,filtered
 streak_reversion,ADAUSDT,5m,-0.132,0.999,-0.13,4804,47,0.43,365,,filtered
 crash_revert,OPUSDT,1m,-0.133,0.975,-0.09,9,31,0.45,180,,filtered
-funding_revert,NEARUSDT,15m,-0.134,0.997,-0.17,749,22,0.23,730,,filtered
 wick_vol,PEPEUSDT,15m,-0.134,0.996,-0.12,454,22,0.36,365,,filtered
 vol_drift,LINKUSDT,15m,-0.137,0.997,-0.13,270,22,0.5,365,,filtered
 funding_revert,LINKUSDT,5m,-0.141,0.998,-0.13,1680,47,0.23,365,,filtered
@@ -649,6 +648,7 @@ spike_bb,BNBUSDT,1m,-0.413,0.934,-0.27,10,31,0.52,180,,filtered
 streak_vol,UNIUSDT,15m,-0.415,0.985,-0.38,406,22,0.23,365,,filtered
 vol_burst_revert,SUIUSDT,15m,-0.417,0.99,-0.38,278,22,0.27,365,,filtered
 streak_bb,AVAXUSDT,5m,-0.421,0.996,-0.4,2267,47,0.66,365,,filtered
+funding_revert,NEARUSDT,15m,-0.422,0.99,-0.78,1360,22,0.27,1460,,filtered
 bb_vol,PEPEUSDT,5m,-0.426,0.993,-0.4,1446,47,0.19,365,,filtered
 wick_vol,BTCUSDT,15m,-0.427,0.986,-0.39,453,22,0.32,365,,filtered
 streak_bb,OPUSDT,15m,-0.428,0.993,-0.39,734,22,0.41,365,,filtered
