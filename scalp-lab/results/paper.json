@@ -1,35 +1,21 @@
 {
  "capital_start": 1000.0,
- "equity": 616.7446827832953,
+ "equity": 584.0955129086491,
  "positions": {
-  "vol_burst_revert-ARBUSDT-5m": {
-   "strategy": "vol_burst_revert",
-   "symbol": "ARBUSDT",
-   "tf": "5m",
-   "signal": -1.0,
-   "entry": 0.1087,
-   "opened": "2026-12-19 21:05:00",
+  "wick_vol-APTUSDT-15m": {
+   "strategy": "wick_vol",
+   "symbol": "APTUSDT",
+   "tf": "15m",
+   "signal": 1.0,
+   "entry": 0.3617,
+   "opened": "2026-12-20 12:30:00",
    "fee_mode": "maker",
-   "oos_sharpe": 2.48,
-   "last_ts": "2026-12-20 06:35:00",
-   "last_px": 0.1146
+   "oos_sharpe": 3.35,
+   "last_ts": "2026-12-20 12:30:00",
+   "last_px": 0.3617
   }
  },
  "closed": [
-  {
-   "key": "wick_vol-AVAXUSDT-15m",
-   "strategy": "wick_vol",
-   "symbol": "AVAXUSDT",
-   "tf": "15m",
-   "side": "long",
-   "entry": 6.716,
-   "exit": 6.576,
-   "pnl_pct": -2.1346,
-   "opened": "2026-11-24 12:30:00",
-   "closed_ts": "2026-11-24 13:45:00",
-   "fee_mode": "maker",
-   "reason": "rotated out"
-  },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
    "strategy": "vol_burst_revert",
@@ -4215,10 +4201,24 @@
    "closed_ts": "2026-12-20 06:35:00",
    "fee_mode": "maker",
    "reason": "rotated out"
+  },
+  {
+   "key": "vol_burst_revert-ARBUSDT-5m",
+   "strategy": "vol_burst_revert",
+   "symbol": "ARBUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 0.1087,
+   "exit": 0.1144,
+   "pnl_pct": -5.2938,
+   "opened": "2026-12-19 21:05:00",
+   "closed_ts": "2026-12-20 07:10:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
   }
  ],
- "updated": "2026-12-20T06:41:36Z",
- "runs": 667,
+ "updated": "2026-12-20T12:55:37Z",
+ "runs": 668,
  "tops": [
   {
    "key": "wick_vol-APTUSDT-15m",
@@ -4231,11 +4231,45 @@
     "w": 0.5
    },
    "fee_mode": "maker",
-   "oos_sharpe": 3.27,
-   "score": 2.98,
+   "oos_sharpe": 3.35,
+   "score": 3.05,
+   "signal": 1.0,
+   "sig_last": "2026-12-20 12:30:00",
+   "sig_pct": 8.17
+  },
+  {
+   "key": "wick_vol-OPUSDT-15m",
+   "strategy": "wick_vol",
+   "symbol": "OPUSDT",
+   "tf": "15m",
+   "params": {
+    "h": 15,
+    "vz": 3.0,
+    "w": 0.4
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 1.83,
+   "score": 1.43,
    "signal": 0.0,
-   "sig_last": "2026-12-17 20:30:00",
-   "sig_pct": 8.08
+   "sig_last": "2026-12-19 06:30:00",
+   "sig_pct": 9.99
+  },
+  {
+   "key": "spike_revert-SUIUSDT-15m",
+   "strategy": "spike_revert",
+   "symbol": "SUIUSDT",
+   "tf": "15m",
+   "params": {
+    "h": 60,
+    "pct": 0.01,
+    "vz": 3.0
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 2.58,
+   "score": 1.34,
+   "signal": 0.0,
+   "sig_last": "2026-12-18 05:45:00",
+   "sig_pct": 10.6
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -4247,51 +4281,35 @@
     "vz": 6.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.8,
-   "score": 1.31,
-   "signal": -1.0,
-   "sig_last": "2026-12-20 06:35:00",
-   "sig_pct": 30.72
-  },
-  {
-   "key": "spike_revert-SUIUSDT-15m",
-   "strategy": "spike_revert",
-   "symbol": "SUIUSDT",
-   "tf": "15m",
-   "params": {
-    "h": 30,
-    "pct": 0.01,
-    "vz": 3.0
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 1.96,
-   "score": 1.27,
+   "oos_sharpe": 1.7,
+   "score": 1.24,
    "signal": 0.0,
-   "sig_last": "2026-12-17 22:15:00",
-   "sig_pct": 5.39
+   "sig_last": "2026-12-20 07:05:00",
+   "sig_pct": 31.02
   }
  ],
  "stats": {
   "n_trades": 300,
   "wins": 171,
   "winrate": 57.0,
-  "equity": 616.74,
-  "pnl_pct": -38.33,
+  "equity": 584.1,
+  "pnl_pct": -41.59,
   "open": 1
  },
  "seen": {
-  "wick_vol-APTUSDT-15m": "2026-12-20 06:15:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-20 06:35:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-20 06:15:00"
+  "wick_vol-APTUSDT-15m": "2026-12-20 12:30:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-20 12:50:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-20 12:30:00",
+  "wick_vol-OPUSDT-15m": "2026-12-20 12:30:00"
  },
  "filter_stats": {
   "total": 1960,
   "low_trades": 344,
   "low_folds": 0,
   "low_pf": 1523,
-  "low_t": 90,
+  "low_t": 89,
   "no_params": 0,
-  "admitted": 3
+  "admitted": 4
  },
  "candidates": [
   {
