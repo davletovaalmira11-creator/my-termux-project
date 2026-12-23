@@ -11,8 +11,20 @@
    "opened": "2026-12-23 07:20:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.8,
-   "last_ts": "2026-12-23 10:20:00",
-   "last_px": 0.1061
+   "last_ts": "2026-12-23 17:30:00",
+   "last_px": 0.105
+  },
+  "streak_bb-LTCUSDT-5m": {
+   "strategy": "streak_bb",
+   "symbol": "LTCUSDT",
+   "tf": "5m",
+   "signal": -1.0,
+   "entry": 42.17,
+   "opened": "2026-12-23 17:30:00",
+   "fee_mode": "maker",
+   "oos_sharpe": 1.68,
+   "last_ts": "2026-12-23 17:30:00",
+   "last_px": 42.17
   }
  },
  "closed": [
@@ -4217,8 +4229,8 @@
    "reason": "signal flip"
   }
  ],
- "updated": "2026-12-23T10:29:52Z",
- "runs": 680,
+ "updated": "2026-12-23T17:38:32Z",
+ "runs": 681,
  "tops": [
   {
    "key": "wick_vol-APTUSDT-15m",
@@ -4231,11 +4243,28 @@
     "w": 0.5
    },
    "fee_mode": "maker",
-   "oos_sharpe": 3.27,
-   "score": 2.98,
+   "oos_sharpe": 3.35,
+   "score": 3.05,
    "signal": 0.0,
    "sig_last": "2026-12-23 02:30:00",
    "sig_pct": 11.21
+  },
+  {
+   "key": "streak_bb-LTCUSDT-5m",
+   "strategy": "streak_bb",
+   "symbol": "LTCUSDT",
+   "tf": "5m",
+   "params": {
+    "h": 60,
+    "k": 1.5,
+    "n_streak": 3
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 1.68,
+   "score": 1.64,
+   "signal": -1.0,
+   "sig_last": "2026-12-23 17:30:00",
+   "sig_pct": 93.55
   },
   {
    "key": "spike_revert-SUIUSDT-15m",
@@ -4253,6 +4282,23 @@
    "signal": 0.0,
    "sig_last": "2026-12-23 03:45:00",
    "sig_pct": 10.77
+  },
+  {
+   "key": "wick_vol-OPUSDT-15m",
+   "strategy": "wick_vol",
+   "symbol": "OPUSDT",
+   "tf": "15m",
+   "params": {
+    "h": 15,
+    "vz": 3.0,
+    "w": 0.4
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 1.83,
+   "score": 1.43,
+   "signal": 0.0,
+   "sig_last": "2026-12-23 02:00:00",
+   "sig_pct": 13.12
   },
   {
    "key": "spike_bb-FILUSDT-15m",
@@ -4282,11 +4328,11 @@
     "vz": 6.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.8,
-   "score": 1.31,
+   "oos_sharpe": 1.7,
+   "score": 1.24,
    "signal": 1.0,
-   "sig_last": "2026-12-23 10:20:00",
-   "sig_pct": 33.6
+   "sig_last": "2026-12-23 17:30:00",
+   "sig_pct": 34.54
   }
  ],
  "stats": {
@@ -4295,22 +4341,24 @@
   "winrate": 55.3,
   "equity": 484.91,
   "pnl_pct": -51.51,
-  "open": 1
+  "open": 2
  },
  "seen": {
-  "wick_vol-APTUSDT-15m": "2026-12-23 10:00:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-23 10:20:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-23 10:00:00",
-  "spike_bb-FILUSDT-15m": "2026-12-23 10:00:00"
+  "wick_vol-APTUSDT-15m": "2026-12-23 17:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-23 17:30:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-23 17:15:00",
+  "spike_bb-FILUSDT-15m": "2026-12-23 17:15:00",
+  "streak_bb-LTCUSDT-5m": "2026-12-23 17:30:00",
+  "wick_vol-OPUSDT-15m": "2026-12-23 17:15:00"
  },
  "filter_stats": {
   "total": 1960,
   "low_trades": 344,
   "low_folds": 0,
   "low_pf": 1523,
-  "low_t": 89,
+  "low_t": 87,
   "no_params": 0,
-  "admitted": 4
+  "admitted": 6
  },
  "candidates": [
   {
