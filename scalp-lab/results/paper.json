@@ -1,35 +1,21 @@
 {
  "capital_start": 1000.0,
- "equity": 460.0041389856093,
+ "equity": 447.77402894257887,
  "positions": {
-  "vol_burst_revert-ARBUSDT-5m": {
-   "strategy": "vol_burst_revert",
-   "symbol": "ARBUSDT",
-   "tf": "5m",
-   "signal": 1.0,
-   "entry": 0.1035,
-   "opened": "2026-12-27 13:30:00",
+  "wick_vol-APTUSDT-15m": {
+   "strategy": "wick_vol",
+   "symbol": "APTUSDT",
+   "tf": "15m",
+   "signal": -1.0,
+   "entry": 0.3384,
+   "opened": "2026-12-27 23:00:00",
    "fee_mode": "maker",
-   "oos_sharpe": 1.81,
-   "last_ts": "2026-12-27 21:00:00",
-   "last_px": 0.1025
+   "oos_sharpe": 3.35,
+   "last_ts": "2026-12-28 01:00:00",
+   "last_px": 0.3371
   }
  },
  "closed": [
-  {
-   "key": "streak_bb-LTCUSDT-5m",
-   "strategy": "streak_bb",
-   "symbol": "LTCUSDT",
-   "tf": "5m",
-   "side": "long",
-   "entry": 43.59,
-   "exit": 43.6,
-   "pnl_pct": -0.0271,
-   "opened": "2026-11-26 10:20:00",
-   "closed_ts": "2026-11-26 12:45:00",
-   "fee_mode": "maker",
-   "reason": "rotated out"
-  },
   {
    "key": "bb_maker-NEARUSDT-1m",
    "strategy": "bb_maker",
@@ -4215,10 +4201,24 @@
    "closed_ts": "2026-12-27 20:45:00",
    "fee_mode": "maker",
    "reason": "rotated out"
+  },
+  {
+   "key": "vol_burst_revert-ARBUSDT-5m",
+   "strategy": "vol_burst_revert",
+   "symbol": "ARBUSDT",
+   "tf": "5m",
+   "side": "long",
+   "entry": 0.1035,
+   "exit": 0.1008,
+   "pnl_pct": -2.6587,
+   "opened": "2026-12-27 13:30:00",
+   "closed_ts": "2026-12-27 23:35:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
   }
  ],
- "updated": "2026-12-27T21:08:45Z",
- "runs": 700,
+ "updated": "2026-12-28T01:23:12Z",
+ "runs": 701,
  "tops": [
   {
    "key": "wick_vol-APTUSDT-15m",
@@ -4231,27 +4231,11 @@
     "w": 0.5
    },
    "fee_mode": "maker",
-   "oos_sharpe": 3.27,
-   "score": 2.98,
-   "signal": 0.0,
-   "sig_last": "2026-12-27 13:00:00",
-   "sig_pct": 15.38
-  },
-  {
-   "key": "funding_revert-ARBUSDT-1m",
-   "strategy": "funding_revert",
-   "symbol": "ARBUSDT",
-   "tf": "1m",
-   "params": {
-    "h": 30,
-    "z": 1.5
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 2.51,
-   "score": 2.51,
-   "signal": 0.0,
-   "sig_last": "",
-   "sig_pct": 0.0
+   "oos_sharpe": 3.35,
+   "score": 3.05,
+   "signal": -1.0,
+   "sig_last": "2026-12-28 01:00:00",
+   "sig_pct": 16.16
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -4265,9 +4249,9 @@
    "fee_mode": "maker",
    "oos_sharpe": 1.8,
    "score": 1.31,
-   "signal": 1.0,
-   "sig_last": "2026-12-27 21:00:00",
-   "sig_pct": 24.37
+   "signal": 0.0,
+   "sig_last": "2026-12-27 23:30:00",
+   "sig_pct": 25.86
   },
   {
    "key": "spike_revert-SUIUSDT-15m",
@@ -4291,24 +4275,23 @@
   "n_trades": 300,
   "wins": 164,
   "winrate": 54.7,
-  "equity": 460.0,
-  "pnl_pct": -54.0,
+  "equity": 447.77,
+  "pnl_pct": -55.22,
   "open": 1
  },
  "seen": {
-  "wick_vol-APTUSDT-15m": "2026-12-27 20:45:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-27 21:00:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-27 20:45:00",
-  "funding_revert-ARBUSDT-1m": "2026-12-27 21:07:00"
+  "wick_vol-APTUSDT-15m": "2026-12-28 01:00:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-28 01:15:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-28 01:00:00"
  },
  "filter_stats": {
   "total": 1960,
   "low_trades": 344,
   "low_folds": 0,
   "low_pf": 1524,
-  "low_t": 88,
+  "low_t": 89,
   "no_params": 0,
-  "admitted": 4
+  "admitted": 3
  },
  "candidates": [
   {
@@ -4360,6 +4343,16 @@
    "pf": 1.121,
    "stability": 0.39,
    "reason": "low_trades"
+  },
+  {
+   "strategy": "funding_revert",
+   "symbol": "ARBUSDT",
+   "tf": "1m",
+   "sharpe": 2.18,
+   "t": 1.42,
+   "pf": 1.028,
+   "stability": 0.45,
+   "reason": "low_t"
   },
   {
    "strategy": "crash_revert",
@@ -4419,16 +4412,6 @@
    "t": 1.72,
    "pf": 1.454,
    "stability": 0.6,
-   "reason": "low_trades"
-  },
-  {
-   "strategy": "crash_revert",
-   "symbol": "SUIUSDT",
-   "tf": "5m",
-   "sharpe": 1.78,
-   "t": 1.69,
-   "pf": 1.151,
-   "stability": 0.19,
    "reason": "low_trades"
   }
  ]
