@@ -4204,8 +4204,8 @@
    "reason": "flat signal"
   }
  ],
- "updated": "2026-12-28T19:29:36Z",
- "runs": 703,
+ "updated": "2026-12-29T02:38:43Z",
+ "runs": 704,
  "tops": [
   {
    "key": "wick_vol-APTUSDT-15m",
@@ -4218,8 +4218,8 @@
     "w": 0.5
    },
    "fee_mode": "maker",
-   "oos_sharpe": 2.84,
-   "score": 2.21,
+   "oos_sharpe": 3.35,
+   "score": 3.05,
    "signal": 0.0,
    "sig_last": "2026-12-28 10:30:00",
    "sig_pct": 18.16
@@ -4234,8 +4234,8 @@
     "vz": 6.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.81,
-   "score": 1.43,
+   "oos_sharpe": 1.7,
+   "score": 1.24,
    "signal": 0.0,
    "sig_last": "2026-12-28 17:10:00",
    "sig_pct": 31.86
@@ -4267,9 +4267,9 @@
   "open": 0
  },
  "seen": {
-  "wick_vol-APTUSDT-15m": "2026-12-28 19:00:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-28 19:20:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-28 19:00:00"
+  "wick_vol-APTUSDT-15m": "2026-12-29 02:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-29 02:30:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-29 02:15:00"
  },
  "filter_stats": {
   "total": 1960,
