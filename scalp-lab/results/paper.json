@@ -11,8 +11,8 @@
    "opened": "2026-12-29 19:20:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.81,
-   "last_ts": "2026-12-29 23:40:00",
-   "last_px": 0.0947
+   "last_ts": "2026-12-30 03:40:00",
+   "last_px": 0.0944
   }
  },
  "closed": [
@@ -4217,8 +4217,8 @@
    "reason": "flat signal"
   }
  ],
- "updated": "2026-12-29T23:47:59Z",
- "runs": 707,
+ "updated": "2026-12-30T03:48:55Z",
+ "runs": 708,
  "tops": [
   {
    "key": "wick_vol-APTUSDT-15m",
@@ -4238,23 +4238,6 @@
    "sig_pct": 19.55
   },
   {
-   "key": "spike_revert-SUIUSDT-15m",
-   "strategy": "spike_revert",
-   "symbol": "SUIUSDT",
-   "tf": "15m",
-   "params": {
-    "h": 30,
-    "pct": 0.01,
-    "vz": 3.0
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 2.5,
-   "score": 1.62,
-   "signal": 0.0,
-   "sig_last": "2026-12-25 20:30:00",
-   "sig_pct": 10.77
-  },
-  {
    "key": "vol_burst_revert-ARBUSDT-5m",
    "strategy": "vol_burst_revert",
    "symbol": "ARBUSDT",
@@ -4267,26 +4250,25 @@
    "oos_sharpe": 1.81,
    "score": 1.43,
    "signal": -1.0,
-   "sig_last": "2026-12-29 23:40:00",
-   "sig_pct": 27.59
+   "sig_last": "2026-12-30 03:40:00",
+   "sig_pct": 29.98
   },
   {
-   "key": "spike_bb-FILUSDT-15m",
-   "strategy": "spike_bb",
-   "symbol": "FILUSDT",
+   "key": "spike_revert-SUIUSDT-15m",
+   "strategy": "spike_revert",
+   "symbol": "SUIUSDT",
    "tf": "15m",
    "params": {
-    "h": 30,
-    "k": 2.5,
+    "h": 60,
     "pct": 0.01,
     "vz": 3.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.69,
-   "score": 1.32,
+   "oos_sharpe": 1.7,
+   "score": 0.88,
    "signal": 0.0,
-   "sig_last": "2026-12-29 22:00:00",
-   "sig_pct": 10.77
+   "sig_last": "2026-12-26 04:00:00",
+   "sig_pct": 21.2
   }
  ],
  "stats": {
@@ -4298,19 +4280,18 @@
   "open": 1
  },
  "seen": {
-  "wick_vol-APTUSDT-15m": "2026-12-29 23:30:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-29 23:40:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-29 23:30:00",
-  "spike_bb-FILUSDT-15m": "2026-12-29 23:30:00"
+  "wick_vol-APTUSDT-15m": "2026-12-30 03:30:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-30 03:40:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-30 03:30:00"
  },
  "filter_stats": {
   "total": 1960,
   "low_trades": 344,
   "low_folds": 0,
   "low_pf": 1524,
-  "low_t": 88,
+  "low_t": 89,
   "no_params": 0,
-  "admitted": 4
+  "admitted": 3
  },
  "candidates": [
   {
