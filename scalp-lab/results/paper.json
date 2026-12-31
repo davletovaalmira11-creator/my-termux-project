@@ -1,22 +1,33 @@
 {
  "capital_start": 1000.0,
- "equity": 452.8912504560338,
- "positions": {},
- "closed": [
-  {
-   "key": "bb_regime-NEARUSDT-1m",
-   "strategy": "bb_regime",
-   "symbol": "NEARUSDT",
-   "tf": "1m",
-   "side": "short",
-   "entry": 3.093,
-   "exit": 3.086,
-   "pnl_pct": 0.1763,
-   "opened": "2026-11-26 18:24:00",
-   "closed_ts": "2026-11-26 19:15:00",
+ "equity": 460.2129923384063,
+ "positions": {
+  "wick_vol-APTUSDT-15m": {
+   "strategy": "wick_vol",
+   "symbol": "APTUSDT",
+   "tf": "15m",
+   "signal": -1.0,
+   "entry": 0.3233,
+   "opened": "2026-12-30 21:45:00",
    "fee_mode": "maker",
-   "reason": "flat signal"
+   "oos_sharpe": 2.84,
+   "last_ts": "2026-12-30 23:45:00",
+   "last_px": 0.3305
   },
+  "spike_revert-SUIUSDT-15m": {
+   "strategy": "spike_revert",
+   "symbol": "SUIUSDT",
+   "tf": "15m",
+   "signal": -1.0,
+   "entry": 0.5421,
+   "opened": "2026-12-30 21:30:00",
+   "fee_mode": "maker",
+   "oos_sharpe": 1.96,
+   "last_ts": "2026-12-30 23:45:00",
+   "last_px": 0.5557
+  }
+ },
+ "closed": [
   {
    "key": "streak_bb-LTCUSDT-5m",
    "strategy": "streak_bb",
@@ -4202,10 +4213,24 @@
    "closed_ts": "2026-12-30 05:25:00",
    "fee_mode": "maker",
    "reason": "flat signal"
+  },
+  {
+   "key": "wick_vol-APTUSDT-15m",
+   "strategy": "wick_vol",
+   "symbol": "APTUSDT",
+   "tf": "15m",
+   "side": "long",
+   "entry": 0.318,
+   "exit": 0.3233,
+   "pnl_pct": 1.6167,
+   "opened": "2026-12-30 19:15:00",
+   "closed_ts": "2026-12-30 21:45:00",
+   "fee_mode": "maker",
+   "reason": "signal flip"
   }
  ],
- "updated": "2026-12-30T18:37:34Z",
- "runs": 710,
+ "updated": "2026-12-31T00:11:50Z",
+ "runs": 711,
  "tops": [
   {
    "key": "vol_burst_revert-ARBUSDT-15m",
@@ -4224,22 +4249,6 @@
    "sig_pct": 28.84
   },
   {
-   "key": "funding_revert-ARBUSDT-1m",
-   "strategy": "funding_revert",
-   "symbol": "ARBUSDT",
-   "tf": "1m",
-   "params": {
-    "h": 30,
-    "z": 1.5
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 2.51,
-   "score": 2.51,
-   "signal": 0.0,
-   "sig_last": "",
-   "sig_pct": 0.0
-  },
-  {
    "key": "wick_vol-APTUSDT-15m",
    "strategy": "wick_vol",
    "symbol": "APTUSDT",
@@ -4252,9 +4261,9 @@
    "fee_mode": "maker",
    "oos_sharpe": 2.84,
    "score": 2.21,
-   "signal": 0.0,
-   "sig_last": "2026-12-30 09:45:00",
-   "sig_pct": 19.03
+   "signal": -1.0,
+   "sig_last": "2026-12-30 23:45:00",
+   "sig_pct": 19.29
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -4271,7 +4280,7 @@
    "score": 1.85,
    "signal": 0.0,
    "sig_last": "2026-12-30 16:15:00",
-   "sig_pct": 11.12
+   "sig_pct": 9.73
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -4283,8 +4292,8 @@
     "vz": 6.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.81,
-   "score": 1.43,
+   "oos_sharpe": 1.8,
+   "score": 1.31,
    "signal": 0.0,
    "sig_last": "2026-12-30 05:20:00",
    "sig_pct": 24.02
@@ -4295,42 +4304,41 @@
    "symbol": "SUIUSDT",
    "tf": "15m",
    "params": {
-    "h": 60,
+    "h": 30,
     "pct": 0.01,
     "vz": 3.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.7,
-   "score": 0.88,
-   "signal": 0.0,
-   "sig_last": "2026-12-26 04:00:00",
-   "sig_pct": 15.9
+   "oos_sharpe": 1.96,
+   "score": 1.27,
+   "signal": -1.0,
+   "sig_last": "2026-12-30 23:45:00",
+   "sig_pct": 8.95
   }
  ],
  "stats": {
   "n_trades": 300,
   "wins": 165,
   "winrate": 55.0,
-  "equity": 452.89,
-  "pnl_pct": -54.71,
-  "open": 0
+  "equity": 460.21,
+  "pnl_pct": -53.98,
+  "open": 2
  },
  "seen": {
-  "wick_vol-APTUSDT-15m": "2026-12-30 18:15:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-30 18:30:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-30 18:15:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-30 18:15:00",
-  "funding_revert-ARBUSDT-1m": "2026-12-30 18:36:00",
-  "wick_vol-OPUSDT-15m": "2026-12-30 18:15:00"
+  "wick_vol-APTUSDT-15m": "2026-12-30 23:45:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-31 00:05:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-30 23:45:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-30 23:45:00",
+  "wick_vol-OPUSDT-15m": "2026-12-30 23:45:00"
  },
  "filter_stats": {
   "total": 1960,
   "low_trades": 344,
   "low_folds": 0,
   "low_pf": 1523,
-  "low_t": 87,
+  "low_t": 88,
   "no_params": 0,
-  "admitted": 6
+  "admitted": 5
  },
  "candidates": [
   {
@@ -4382,6 +4390,16 @@
    "pf": 1.121,
    "stability": 0.39,
    "reason": "low_trades"
+  },
+  {
+   "strategy": "funding_revert",
+   "symbol": "ARBUSDT",
+   "tf": "1m",
+   "sharpe": 2.18,
+   "t": 1.42,
+   "pf": 1.028,
+   "stability": 0.45,
+   "reason": "low_t"
   },
   {
    "strategy": "crash_revert",
@@ -4441,16 +4459,6 @@
    "t": 1.72,
    "pf": 1.454,
    "stability": 0.6,
-   "reason": "low_trades"
-  },
-  {
-   "strategy": "crash_revert",
-   "symbol": "SUIUSDT",
-   "tf": "5m",
-   "sharpe": 1.78,
-   "t": 1.69,
-   "pf": 1.151,
-   "stability": 0.19,
    "reason": "low_trades"
   }
  ]
