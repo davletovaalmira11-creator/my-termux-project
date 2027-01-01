@@ -11,6 +11,7 @@ crash_revert,ARBUSDT,1m,2.056,1.365,1.34,14,31,0.32,180,,filtered
 spike_revert,SUIUSDT,15m,1.96,1.078,1.8,209,22,0.23,365,,passed
 crash_revert,SOLUSDT,15m,1.903,1.182,1.75,57,22,0.18,365,,filtered
 squeeze_pop,XRPUSDT,5m,1.88,1.084,1.78,183,47,0.3,365,,filtered
+bb_maker,NEARUSDT,1m,1.854,1.011,1.21,3404,31,0.35,180,,passed
 spike_revert,LTCUSDT,15m,1.832,1.118,1.68,98,22,0.27,365,,filtered
 crash_revert,BTCUSDT,5m,1.811,1.454,1.72,8,47,0.6,365,,filtered
 vol_burst_revert,ARBUSDT,5m,1.799,1.027,1.71,929,47,0.26,365,,passed
@@ -47,7 +48,6 @@ streak_vol,NEARUSDT,1m,1.214,1.01,0.79,2453,31,0.35,180,,filtered
 spike_bb,LTCUSDT,15m,1.211,1.084,1.11,109,22,0.27,365,,filtered
 bb_vol,OPUSDT,1m,1.207,1.011,0.79,2149,31,0.13,180,,filtered
 funding_revert,SUIUSDT,5m,1.202,1.014,1.14,1800,47,0.45,365,,passed
-bb_maker,NEARUSDT,1m,1.185,1.007,0.77,3573,31,0.32,180,,filtered
 vol_burst_revert,ARBUSDT,15m,1.182,1.028,1.09,316,22,0.27,365,,passed
 bb_regime,NEARUSDT,1m,1.181,1.007,0.77,2479,31,0.23,180,,filtered
 spike_bb,DOGEUSDT,5m,1.179,1.068,1.12,139,47,0.34,365,,filtered
